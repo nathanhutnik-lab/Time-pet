@@ -16,8 +16,14 @@ Hello, thank you for trying out my virtual pet.
 - If this projects gets attention i am planing to add more features...
 
 ## Download 
-1. Download "TimePet.exe" from my github link 
-2. Run it, no installation needed.
+1. Download `TimePet.exe` from [Releases](https://github.com/nathanhutnik-lab/Time-pet/releases/latest)
+
+## Controls
+- Left click: open or close the menu
+- Drag: pick up the cat
+- Right click on the cat: quit
+- Right click on a shelf: remove it
+
 
 Windows may show a warning because the app is not signed, but everything is safe and open source for anyone
 to try it out.
@@ -37,5 +43,6 @@ I used claude only for bug fixing but decided to rewrite the solution myself. Ev
 ## Known Issues
 - Works only on the main monitor
 - Times and health reset when you close the app
+
 
 ## made by Nathan Hutnik
